@@ -1,12 +1,3 @@
-# ☕ CODSOFT Java Development Internship
-
-This repository contains the projects completed as part of the **CODSOFT Java Development Internship**.
-
-The projects are developed using **Java** while following Object-Oriented Programming (OOP) principles, clean coding practices, and user-friendly designs.
-
----
-
-## 📌 Tasks Completed
 
 ### ✅ Task 1 - Number Game
 
@@ -162,43 +153,3 @@ git clone https://github.com/your-username/CODSOFT.git
 4. Compile and run the `Main.java` (or `NumberGame.java` for Task 1).
 
 ---
-
-# 🎯 Learning Outcomes
-
-Through these projects, I gained practical experience in:
-
-- Object-Oriented Programming (OOP)
-- Java Collections
-- File Handling
-- GUI Development with Swing
-- REST API Integration
-- HTTP Requests
-- JSON Parsing
-- Exception Handling
-- Modular Code Design
-- User Input Validation
-
----
-
-# 📸 Screenshots
-
-> Screenshots of each project can be added here after execution.
-
----
-
-# 📄 Internship
-
-These projects were completed as part of the **CODSOFT Java Development Internship Program**.
-
----
-
-# 👨‍💻 Author
-
-**Aravind G**
-
-- GitHub: https://github.com/aravind-jdev
-- LinkedIn: https://www.linkedin.com/in/aravind-j-dev
-
----
-
-⭐ If you found this repository useful, consider giving it a **Star**.
